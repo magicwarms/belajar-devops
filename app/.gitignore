@@ -1,0 +1,65 @@
+# If you prefer the allow list template instead of the deny list, see community template:
+# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
+#
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Code coverage profiles and other test artifacts
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+
+
+# Editor/IDE
+# .idea/
+# .vscode/
+
+tmp
+
+# Secret dan konfigurasi lokal
+# env file
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.agekey
+keys.txt
+*.kubeconfig
+kubeconfig
+# OpenTofu / Terraform (.terraform.lock.hcl tetap di-commit)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+# Ansible
+*.retry
+.vault_pass*
+# Hasil build
+bin/
+*.test
+coverage.out
+# Data operasional
+backups/
+*.dump
+deploy.log
+.deploy.lock
